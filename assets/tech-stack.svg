@@ -124,7 +124,7 @@
 
       <rect x="0" y="36" width="192" height="30" rx="7" fill="#10131E" stroke="#1E293B"/>
       <circle cx="14" cy="51" r="3.5" fill="#ED0C1F"/>
-      <text class="chip-text" x="28" y="56">LiteLLM Gateway</text>
+      <text class="chip-text" x="28" y="56">Groq Inference API</text>
 
       <rect x="0" y="72" width="192" height="30" rx="7" fill="#10131E" stroke="#1E293B"/>
       <circle cx="14" cy="87" r="3.5" fill="#ED0C1F"/>

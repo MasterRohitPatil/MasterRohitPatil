@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="./assets/reactor-core.svg" alt="Rohit Patil — Applied AI, Systems &amp; Data Engineering" width="100%"/>
+  <img src="./assets/reactor-core.svg?v=2" alt="Rohit Patil — Applied AI, Systems &amp; Data Engineering" width="100%"/>
 </p>
 
 <p align="center">
   <a href="mailto:rohit.newchallenger@gmail.com"><img src="https://img.shields.io/badge/EMAIL-060709?style=for-the-badge&logo=gmail&logoColor=ED0C1F&labelColor=18181B" alt="Email Rohit Patil"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rohit-patil-a135222b7"><img src="https://img.shields.io/badge/LINKEDIN-060709?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0VEMEMxRiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=18181B" alt="LinkedIn — Rohit Patil"/></a>&nbsp;
   <img src="https://img.shields.io/badge/MUMBAI,_INDIA-060709?style=for-the-badge&logo=googlemaps&logoColor=ED0C1F&labelColor=18181B" alt="Mumbai, India"/>
-  <!-- Add LinkedIn & Portfolio badges here once exact LinkedIn URL and masterrohitpatil.github.io are live -->
 </p>
 
 <p align="center">
-  <img src="./assets/four-pillars.svg?v=2" alt="4 Career Tracks: Data Analytics, Data Science, AI Systems, Full-Stack" width="100%"/>
+  <img src="./assets/four-pillars.svg?v=3" alt="4 Career Tracks: Data Analytics, Data Science, AI Systems, Full-Stack" width="100%"/>
 </p>
 
 ---
@@ -53,10 +53,10 @@
       <sub>Python · YOLOv8 · OpenCV · pyttsx3 · Tkinter</sub>
     </td>
     <td width="50%" valign="top">
-      <h4><span>Multi-LLM Workspace</span> <i>(Private / NDA)</i></h4>
+      <h4><span>Multi-LLM Workspace</span> <i>(Automachina · NDA)</i></h4>
       <b>Enterprise Parallel LLM Orchestration &amp; Telemetry</b><br>
-      6-month internship system: simultaneous prompting across LLM providers, parallel response streaming panes, token diffs, and real-time latency/cost telemetry.<br>
-      <sub>React 18 · TypeScript · FastAPI · WebSockets · LiteLLM · Docker</sub>
+      6-month internship system at Automachina: concurrent prompting across Groq &amp; Gemini APIs, parallel streaming panes, visual diffs, and real-time latency/cost telemetry.<br>
+      <sub>React 18 · TypeScript · FastAPI · WebSockets · Groq API · Gemini API · Docker Compose</sub>
     </td>
   </tr>
   <tr>
@@ -71,20 +71,19 @@
 
 ---
 
-### Industry Experience (10 Months Cumulative)
+### Industry Experience (9 Months Internships)
 
-| Role | Domain / Organization | Duration | Focus &amp; Technical Impact |
+| Role | Organization | Duration | Focus &amp; Technical Impact |
 | :--- | :--- | :---: | :--- |
-| **Gen AI &amp; Full-Stack Intern** | Multi-LLM Workspace *(Under NDA)* | 6 Months | Parallel streaming interface, WebSocket state sync, and real-time token/cost telemetry using FastAPI &amp; React 18. |
-| **Data Analytics &amp; BI Intern** | Adventure Works Capstone | 3 Months | Star-Schema dimensional data models, Apr–Mar fiscal calendar logic, and executive Power BI / Tableau dashboards. |
-| **Cloud &amp; Agentic AI Intern** | IBM Cloud Lite Services | 1 Month | Autonomous travel agent workflow architectures with cloud service integration. |
+| **Web Dev &amp; LLM Engineering Intern** | Automachina *(Codebase Under NDA)* | 6 Months | Built a multi-LLM workspace with concurrent prompting across Groq &amp; Gemini APIs, parallel streaming panes, visual diffs, and WebSocket token/latency/cost telemetry (React 18, TypeScript, FastAPI, Docker Compose). |
+| **Data Analyst Intern** | AI Variant | 3 Months | End-to-end Adventure Works sales analytics pipeline: MySQL transactional unions, star-schema modeling, Apr–Mar fiscal calendar DAX, and interactive Power BI &amp; Tableau executive dashboards. |
 
 ---
 
 ### Technical Stack &amp; Capabilities
 
 <p align="center">
-  <img src="./assets/tech-stack.svg?v=2" alt="Technical Arsenal &amp; Capabilities" width="100%"/>
+  <img src="./assets/tech-stack.svg?v=3" alt="Technical Arsenal &amp; Capabilities" width="100%"/>
 </p>
 
 ---
@@ -116,12 +115,21 @@
 
 ---
 
-### Honors &amp; Certifications
+### Certifications &amp; Technical Programs
 
-* **Google Cloud Certified:** Generative AI
-* **State-Level Finalist:** Anveshna Science &amp; Engineering Project Competition
-* **1st Runner-Up:** Eureka Technical Symposium
-* **1st Runner-Up:** Cognition &amp; Vision-101
+* **NASSCOM:** Certificate Program in Data Analyst *(Assessment Cleared)*
+* **ExcelR:** Data Analyst Programme — Certificate of Excellence
+* **Microsoft Fabric:** Lakehouse, Medallion Architecture &amp; Data Orchestration *(CloudThat × Microsoft × NASSCOM)*
+* **Google Cloud Gen AI Study Jams:** Top 20 Performer *(GDG on Campus SIES GST — Prompt Design, Vertex AI, Gemini Apps)*
+* **IBM Cloud / Edunet Foundation:** 1-Month Virtual Cloud &amp; Agentic AI Program *(Autonomous Travel-Agent Workflow + IBM SkillsBuild RAG Lab)*
+
+### Honors &amp; Technical Competitions
+
+* **Cognition Project Presentation (SIES GST):** 2nd Prize for **3 consecutive years (2024, 2025, 2026)** *(judged by external panel among 35+ teams in 2025)*
+* **Eureka Technical Symposium (IEEE SIES GST) &amp; Vision-101:** Runner-Up
+* **Hack Devengers 2.0:** Top 50 Projects Nationally
+* **Smart India Hackathon (SIH):** Team Leader (*CipherX*) — Problem Statements 26078 &amp; 26099
+* **Anveshana Science &amp; Engineering Fair (Samsung &amp; Agastya Foundation):** Regional Participant
 * **Fintech Innovation:** FinSight / Hisab-Hero *(Patent Pending)*
 
 ---
@@ -139,7 +147,7 @@
 <br/><br/>
 
 <p align="center">
-  <img src="./assets/stats.svg?v=authentic-1" width="49%" alt="Rohit Patil's GitHub Stats" />&nbsp;
+  <img src="./assets/stats.svg?v=2" width="49%" alt="Rohit Patil's GitHub Activity &amp; Top Languages" />&nbsp;
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MasterRohitPatil&border_radius=16&background=050505&border=27272a&stroke=27272a&ring=ED0C1F&fire=ED0C1F&currStreakLabel=ffffff&sideLabels=b4b4bd&currStreakNum=ffffff&sideNums=ffffff&dates=b4b4bd" width="49%" alt="GitHub Streak" />
 </p>
 

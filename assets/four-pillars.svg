@@ -109,7 +109,7 @@
     <text class="p-stack" x="20" y="270">Advanced Excel DAX · ETL</text>
     <line x1="20" y1="290" x2="252" y2="290" stroke="#1E293B" stroke-width="1"/>
     <text class="p-metric" x="20" y="318">FLAGSHIP: Adventure-Works</text>
-    <text class="p-body" x="20" y="342" font-size="13">3M Capstone · Star-Schema ETL</text>
+    <text class="p-body" x="20" y="342" font-size="13">AI Variant Intern · Star-Schema ETL</text>
   </g>
 
   <!-- ================= CARD 2: DATA SCIENCE & CLINICAL ML ================= -->
@@ -203,10 +203,10 @@
 
     <!-- Details -->
     <text class="p-stack" x="20" y="248">Hybrid RAG · FAO/IPCC Corpus</text>
-    <text class="p-stack" x="20" y="270">Gemini API · LiteLLM · Pydantic</text>
+    <text class="p-stack" x="20" y="270">Gemini API · Groq API · Pydantic</text>
     <line x1="20" y1="290" x2="252" y2="290" stroke="#1E293B" stroke-width="1"/>
     <text class="p-metric" x="20" y="318">FLAGSHIP: Bio-Nexus</text>
-    <text class="p-body" x="20" y="342" font-size="13">Google Cloud Certified GenAI</text>
+    <text class="p-body" x="20" y="342" font-size="13">GCP GenAI Study Jams Top 20</text>
   </g>
 
   <!-- ================= CARD 4: FULL-STACK & SYSTEMS RESILIENCE ================= -->
@@ -260,6 +260,6 @@
     <text class="p-stack" x="20" y="270">WebSockets · Supabase · Docker</text>
     <line x1="20" y1="290" x2="268" y2="290" stroke="#1E293B" stroke-width="1"/>
     <text class="p-metric" x="20" y="318">FLAGSHIP: sentinel-grid</text>
-    <text class="p-body" x="20" y="342" font-size="13">6M GenAI Workspace (NDA)</text>
+    <text class="p-body" x="20" y="342" font-size="13">Automachina · 6M Intern (NDA)</text>
   </g>
 </svg>
