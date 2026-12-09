@@ -8,7 +8,7 @@
   aria-labelledby="descId"
 >
   <title id="titleId">ROHIT PATIL · GitHub Activity &amp; Top Languages</title>
-  <desc id="descId">Commits (last year): 190, Public Repos: 8, Contributed to: 8. Top Languages: Python 55.5%, TypeScript 33.4%, HTML 6.8%, JavaScript 2.9%</desc>
+  <desc id="descId">Commits (last year): 190, Public Repos: 8, Contributed to: 8. Top Languages: Python 55.4%, TypeScript 33.4%, HTML 6.8%, JavaScript 2.9%</desc>
   <style>
     .header {
       font: 700 16.5px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -102,9 +102,9 @@
     <text class="section-label" x="254" y="64">TOP LANGUAGES</text>
     <g class="stagger" style="animation-delay: 450ms" transform="translate(254, 78)">
       <text class="lang-name" x="0" y="9">Python</text>
-      <text class="lang-pct" x="218" y="9" text-anchor="end">55.5%</text>
+      <text class="lang-pct" x="218" y="9" text-anchor="end">55.4%</text>
       <rect x="0" y="14" width="218" height="5" rx="2.5" fill="#18181b" />
-      <rect x="0" y="14" width="121.0" height="5" rx="2.5" fill="#ED0C1F" />
+      <rect x="0" y="14" width="120.8" height="5" rx="2.5" fill="#ED0C1F" />
     </g>
     <g class="stagger" style="animation-delay: 570ms" transform="translate(254, 104)">
       <text class="lang-name" x="0" y="9">TypeScript</text>
